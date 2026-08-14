@@ -1,0 +1,341 @@
+/* ===== Reset & Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(180deg, #f3f6fb 0%, #eef2fb 100%);
+  color: #172033;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  line-height: 1.55;
+  color: #45516b;
+}
+
+/* ===== Header ===== */
+header {
+  height: 64px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header strong {
+  font-size: 17px;
+  color: #1d4ed8;
+  letter-spacing: -0.02em;
+}
+
+/* ===== Cards / Layout ===== */
+.card {
+  background: #fff;
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(20, 35, 60, 0.08);
+  animation: fadeUp 0.35s ease both;
+}
+
+.auth {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.auth .card {
+  width: min(440px, 100%);
+  margin: 0;
+}
+
+.auth .card h1 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.auth p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.auth a {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Inputs & Buttons ===== */
+input {
+  display: block;
+  width: 100%;
+  padding: 13px 14px;
+  margin: 10px 0;
+  border: 1.5px solid #d7deea;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 20px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.small {
+  padding: 8px 14px;
+  font-size: 13px;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.small:hover:not(:disabled) {
+  background: #e2e8f0;
+}
+
+/* ===== Quiz Options ===== */
+.options {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.options button {
+  background: #f8fafc;
+  color: #172033;
+  border: 1.5px solid #d7deea;
+  text-align: left;
+  padding: 14px 16px;
+  font-weight: 500;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.options button:hover:not(:disabled) {
+  border-color: #93b4f7;
+  background: #f5f8ff;
+}
+
+.options button.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.options button b {
+  color: #2563eb;
+  min-width: 18px;
+}
+
+/* ===== Progress ===== */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #45516b;
+}
+
+.bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 99px;
+  margin: 10px 0 28px;
+  overflow: hidden;
+}
+
+.bar div {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #4f8dff);
+  border-radius: 99px;
+  transition: width 0.25s ease;
+}
+
+/* ===== Nav (Prev/Next) ===== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* ===== Error ===== */
+.error {
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: 14px 0;
+}
+
+/* ===== Result Screen ===== */
+.result {
+  text-align: center;
+  padding: 12px 0;
+}
+
+.score {
+  font-size: 64px;
+  font-weight: 800;
+  color: #2563eb;
+  margin: 8px 0;
+  animation: popIn 0.4s ease both;
+}
+
+.result p {
+  font-size: 16px;
+}
+
+.result p b {
+  color: #172033;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===== Admin Table ===== */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin-table th {
+  text-align: left;
+  color: #45516b;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-bottom: 1.5px solid #e5e9f2;
+  white-space: nowrap;
+}
+
+.admin-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eef1f7;
+  vertical-align: top;
+}
+
+.admin-table tr:hover td {
+  background: #f8fafc;
+}
+
+.status-correct {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.status-wrong {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .card {
+    margin: 20px 12px;
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  header {
+    padding: 0 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .score {
+    font-size: 48px;
+  }
+
+  .nav {
+    flex-direction: column-reverse;
+  }
+
+  .nav button {
+    width: 100%;
+  }
+}

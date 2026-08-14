@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is 2 + 2?",
+    "options": {"A":"3","B":"4","C":"5","D":"6"},
+    "correctAnswer": "B"
+  },
+  {
+    "question": "Which language is used to structure a web page?",
+    "options": {"A":"HTML","B":"SQL","C":"Python","D":"Java"},
+    "correctAnswer": "A"
+  }
+]

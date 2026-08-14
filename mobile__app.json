@@ -1,0 +1,13 @@
+{
+  "expo":{
+    "name":"Quiz App",
+    "slug":"quiz-app",
+    "version":"1.0.0",
+    "orientation":"portrait",
+    "scheme":"quizapp",
+    "userInterfaceStyle":"light",
+    "plugins":["expo-router"],
+    "android":{"package":"com.quizapp.student"},
+    "ios":{"bundleIdentifier":"com.quizapp.student"}
+  }
+}
